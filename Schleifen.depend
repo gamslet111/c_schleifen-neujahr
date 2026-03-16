@@ -1,0 +1,41 @@
+# depslib dependency file v1.0
+1642763280 source:/home/schueler/Dokumente/Schleifen/main.c
+	<stdio.h>
+	<stdlib.h>
+	"console.h"
+
+1642756080 source:/home/schueler/Dokumente/Schleifen/console.c
+	"console.h"
+	<stdarg.h>
+	<termios.h>
+	<stdio.h>
+	<unistd.h>
+	<windows.h>
+	<conio.h>
+	<time.h>
+	<stdio.h>
+
+1642756080 /home/schueler/Dokumente/Schleifen/console.h
+	<windows.h>
+	<conio.h>
+
+1642778520 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\schleifen\console.c
+	"console.h"
+	<stdarg.h>
+	<termios.h>
+	<stdio.h>
+	<unistd.h>
+	<windows.h>
+	<conio.h>
+	<time.h>
+	<stdio.h>
+
+1642778520 c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\schleifen\console.h
+	<windows.h>
+	<conio.h>
+
+1642845051 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\schleifen\main.c
+	<stdio.h>
+	<stdlib.h>
+	"console.h"
+
